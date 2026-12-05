@@ -1,0 +1,28 @@
+{
+  "slug": "shopee-br-ad-roas-dynamic-pricing-optimizer",
+  "name": "Shopee-BR Ad-ROAS Dynamic Pricing Optimizer",
+  "platform": "shopee",
+  "niche": "Shopee Open Platform • Ad-Spend Profitability Automation",
+  "pitch_summary": "Automatically adjusts product prices in real-time to maintain a target ROAS by factoring in the 20% total commission (14% base + 6% FSS) and real-time Shopee Ads CPC data. It prevents 'zombie sales' where ad-spend exceeds the net margin after fixed item fees.",
+  "price_display": "R$ 249,90/mês",
+  "actions": [
+    "sync_ad_performance_data",
+    "calculate_dynamic_price_floor",
+    "update_listing_price_batch"
+  ],
+  "sample_payload": {
+    "shop_id": 12345678,
+    "target_roas": 4.5,
+    "fixed_item_fee_brl": 3.0,
+    "cost_of_goods_sold": 45.5,
+    "enable_auto_adjustment": true,
+    "max_price_ceiling": 129.9
+  },
+  "scopes": [
+    "seller.product_write",
+    "seller.product_read",
+    "seller.ads_read",
+    "seller.order_read"
+  ],
+  "payment_url": "https://buy.stripe.com/28E14pfIBbSq6G80VJ9MZ33"
+}
